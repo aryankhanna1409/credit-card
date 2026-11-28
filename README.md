@@ -72,6 +72,6 @@ The notebooks were written for Google Colab and read data from paths such as `/c
 
 Applied machine learning on Indian credit-card spending
 
-<sub>Part of <a href="https://github.com/aryankhanna1409">Aryan Khanna's portfolio</a>: one loop, five pours, from robots to AI systems.</sub>
+<sub>Part of <a href="https://github.com/aryankhanna1409">Aryan Khanna's portfolio</a>: one loop, five stops, from robots to AI systems.</sub>
 
 </div>
